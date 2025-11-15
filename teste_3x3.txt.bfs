@@ -1,0 +1,9 @@
+ALGORITIMO: BFS
+HEURISTICA: 
+ORIGEM: (0,0)
+DESTINO: (2,2)
+CAMINHO: (0,0) -> (0,1) -> (1,1) -> (2,1) -> (2,2)
+CUSTO: 12
+NOS EXPANDIDOS: 9
+NOS VISITADOS: (0,0) -> (0,1) -> (0,2) -> (1,1) -> (1,2) -> (1,0) -> (2,1) -> (2,0) -> (2,2)
+TEMPO (ms): 3,34
